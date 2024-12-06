@@ -1,1 +1,0 @@
-# description of ![](https://github**``**.blog/)project 
